@@ -55,7 +55,7 @@ Themes and other plugins can modify what post meta gets imported using the `ucf_
 
 #### Example
 
-```
+```php
 <?php
 // Add the `my_custom_meta` meta value on all imported degrees
 function my_custom_degree_meta( $meta, $program ) {
@@ -75,7 +75,7 @@ Themes and other plugins can modify what taxonomy term data gets imported using 
 
 #### Example
 
-```
+```php
 <?php
 // Add the "My Tag" and "Another Tag" post tags to all imported degrees
 function my_custom_degree_terms( $terms, $program ) {
