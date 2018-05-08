@@ -13,7 +13,7 @@ Modify the output of the `[career-paths]` shortcode by passing in one or more of
 | -------- | ------------- | --------- |
 | post_type | The post type name of the post the career paths are assigned to. | degree |
 | post_slug | The slug of a post object whose career paths should be fetched. | `null` (the current post object is referenced if a unique slug isn't specified) |
-| layout | The layout to use for displaying the career paths list. Must provide the layout slug | classic |
+| layout | The [layout](layouts/) to use for displaying the career paths list. Must provide the layout slug | classic |
 | title | Custom heading text to display in a `<h2>` element above the career paths list | `null` (no heading is displayed) |
 
 ### Examples
