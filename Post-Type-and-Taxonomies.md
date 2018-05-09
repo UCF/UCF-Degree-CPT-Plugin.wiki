@@ -8,6 +8,7 @@ Degree plans describe a top-level degree option (e.g. "Art (BA)"), while subplan
 
 While it's generally expected that degree posts be directly representative of existing degree programs, custom degree posts added to your site manually are still perfectly valid.  However, if you wish to [import degree data to your site](Degree-Importer/) on a regular basis, you'll probably want to [exclude these custom degrees from the import process](Degree-Importer/#exclude-degrees-from-the-import-process).
 
+
 ## Taxonomies
 
 This plugin comes with support for the following taxonomies out-of-the-box:
@@ -42,3 +43,12 @@ If you don't intend on importing degrees on a regular basis, this hierarchy can 
 Career paths are a non-hierarchical taxonomy (like tags) that allow you to define potential careers that a student could pursue upon graduation with a given degree.  These are always site-specific and are not modified during the degree import process.
 
 For example, the "Criminal Justice (MS)" degree might have career paths such as "FBI Agent", "Police Detective", and "U.S. Marshal".
+
+
+## Post Meta
+
+Additional degree information for imported degrees, such as plan codes and subplan codes, is stored as post metadata.  Out-of-the-box, this metadata is not visible in the WordPress admin.
+
+If you'd like to make these meta values visible for each degree from the post editor, we recommend adding read-only meta fields using a plugin such as Advanced Custom Fields.
+
+Imported post meta and descriptions of each can be found on the [Degree Importer page](Degree-Importer#imported-data).
