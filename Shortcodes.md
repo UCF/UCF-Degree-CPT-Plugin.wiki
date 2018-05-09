@@ -1,7 +1,7 @@
 The UCF Degree CPT plugin provides the following shortcodes for easily displaying degree-related information:
 
 ## [career-paths]
-Displays a simple list of career paths assigned to a post.
+Displays a simple list of [career paths](Post-Type-and-Taxonomies#career-paths) assigned to a post.
 
 ### Basic Usage
 To display a list of career paths assigned to the current post, simply add `[career-paths]` to the content of the post you'd like the list to appear on.
